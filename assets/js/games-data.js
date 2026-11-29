@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Our life now & forever (Acceso anticipado)",
+        page: "our-life-nf.html",
+        cover: "our-life-nf.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "prisoners",
         page: "prisoners.html",
         cover: "prisoners.webp",
@@ -740,16 +749,6 @@ const games = [
         pc: true,
         android: true,
     },
-    {
-        title: "Our life now & forever",
-        page: "our-life-nf.html",
-        cover: "our-life-nf.webp",
-        featured: false,
-        language: "Español",
-        pc: true,
-        android: true,
-    },
-
     {
         title: "Insomnia jeff the killer",
         page: "insomnia-jeff-the-killer.html",
