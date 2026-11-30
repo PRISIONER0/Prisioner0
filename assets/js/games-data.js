@@ -1399,16 +1399,6 @@ const games = [
         pc: true,
         android: true,
     },
-    
-    {
-        title: "A date with death 2",
-        page: "a-date-with-death-2.html",
-        cover: "a-date-with-death-2.webp",
-        featured: false,
-        language: "Español",
-        pc: true,
-        android: false,
-    },
     {
         title: "Mirage-noir",
         page: "mirage-noir.html",
@@ -1418,7 +1408,6 @@ const games = [
         pc: true,
         android: true,
     },
-
     {
         title: "Crisis the third way",
         page: "crisis-the-third-way.html",
