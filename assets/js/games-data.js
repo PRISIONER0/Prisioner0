@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Fnaf Daybreak (ACTUALIZADO)",
+        page: "fnaf-daybreak.html",
+        cover: "fnaf-daybreak.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Our life now & forever (Acceso anticipado)",
         page: "our-life-nf.html",
         cover: "our-life-nf.webp",
@@ -521,15 +530,6 @@ const games = [
         featured: false,
         language: "Español/Portuguese",
         pc: false,
-        android: true,
-    },
-    {
-        title: "Fnaf Daybreak",
-        page: "fnaf-daybreak.html",
-        cover: "fnaf-daybreak.webp",
-        featured: false,
-        language: "Español/Portuguese",
-        pc: true,
         android: true,
     },
     {
