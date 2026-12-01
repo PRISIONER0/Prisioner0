@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "A wire of love lets date that tv man",
+        page: "a-wire-of-love-lets-date-that-tv-man.html",
+        cover: "a-wire-of-love-lets-date-that-tv-man.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Fnaf Daybreak (ACTUALIZADO)",
         page: "fnaf-daybreak.html",
         cover: "fnaf-daybreak.webp",
