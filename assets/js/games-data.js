@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Empty box",
+        page: "empty-box.html",
+        cover: "empty-box.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "A wire of love lets date that tv man",
         page: "a-wire-of-love-lets-date-that-tv-man.html",
         cover: "a-wire-of-love-lets-date-that-tv-man.webp",
