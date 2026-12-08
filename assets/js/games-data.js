@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "La villana quiere salvar su compromiso",
+        page: "la-villana-quiere-salvar-su-compromiso.html",
+        cover: "la-villana-quiere-salvar-su-compromiso.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Megami sama no osouji",
         page: "megami-sama-no-osoji.html",
         cover: "megami-sama-no-osoji.webp",
