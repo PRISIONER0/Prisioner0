@@ -65,15 +65,6 @@ const games = [
     // ================================
 
     {
-        title: "Lay it bare",
-        page: "lay-it-bare.html",
-        cover: "lay-it-bare.webp",
-        featured: false,
-        language: "Español/Portuguese",
-        pc: true,
-        android: true,
-    },
-    {
         title: "Empty box",
         page: "empty-box.html",
         cover: "empty-box.webp",
