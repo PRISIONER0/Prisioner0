@@ -65,6 +65,24 @@ const games = [
     // ================================
 
     {
+        title: "Megami sama no osouji",
+        page: "megami-sama-no-osoji.html",
+        cover: "megami-sama-no-osoji.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
+        title: "Upright unknown",
+        page: "UPRIGHT-UNKNOWN.html",
+        cover: "UPRIGHT-UNKNOWN.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Empty box",
         page: "empty-box.html",
         cover: "empty-box.webp",
