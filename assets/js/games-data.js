@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "U dont get it",
+        page: "u-dont-get-it.html",
+        cover: "u-dont-get-it.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "La villana quiere salvar su compromiso",
         page: "la-villana-quiere-salvar-su-compromiso.html",
         cover: "la-villana-quiere-salvar-su-compromiso.webp",
