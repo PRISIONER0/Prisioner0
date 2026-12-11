@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Time bound",
+        page: "time-bound.html",
+        cover: "time-bound.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "U dont get it",
         page: "u-dont-get-it.html",
         cover: "u-dont-get-it.webp",
