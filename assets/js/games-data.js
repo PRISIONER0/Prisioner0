@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Insomnia jeff the killer (2.0)",
+        page: "insomnia-jeff-the-killer.html",
+        cover: "insomnia-jeff-the-killer.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Time bound",
         page: "time-bound.html",
         cover: "time-bound.webp",
@@ -807,15 +816,6 @@ const games = [
         title: "Fatedmate",
         page: "fatedmate.html",
         cover: "fatedmate.webp",
-        featured: false,
-        language: "Español",
-        pc: true,
-        android: true,
-    },
-    {
-        title: "Insomnia jeff the killer",
-        page: "insomnia-jeff-the-killer.html",
-        cover: "insomnia-jeff-the-killer.webp",
         featured: false,
         language: "Español",
         pc: true,
