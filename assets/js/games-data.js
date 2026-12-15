@@ -1138,15 +1138,6 @@ const games = [
         android: true,
     },
     {
-        title: "Dont pick up stray aliens",
-        page: "dont-pick-up-stray-aliens.html",
-        cover: "dont-pick-up-stray-aliens.webp",
-        featured: false,
-        language: "Español",
-        pc: true,
-        android: true,
-    },
-    {
         title: "Incursion",
         page: "incursion.html",
         cover: "incursion.webp",
