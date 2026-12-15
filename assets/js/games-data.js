@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Theres Something Wrong With My Blind Date",
+        page: "Theres-Something-Wrong-With-My-Blind-Date.html",
+        cover: "Theres-Something-Wrong-With-My-Blind-Date.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Insomnia jeff the killer (2.0)",
         page: "insomnia-jeff-the-killer.html",
         cover: "insomnia-jeff-the-killer.webp",
