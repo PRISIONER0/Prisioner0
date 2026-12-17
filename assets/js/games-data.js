@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Who is the yandere",
+        page: "who-is-the-yandere.html",
+        cover: "who-is-the-yandere.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Theres Something Wrong With My Blind Date",
         page: "Theres-Something-Wrong-With-My-Blind-Date.html",
         cover: "Theres-Something-Wrong-With-My-Blind-Date.webp",
