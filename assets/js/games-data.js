@@ -49,11 +49,11 @@ const games = [
     },
 
     {
-        title: "The false sun",
+        title: "The false sun(ARREGLADO)",
         page: "the-false-sun.html",
         cover: "the-false-sun.webp",
         featured: true,
-        language: "Español",
+        language: "Español/Portuguese",
         pc: true,
         android: true,
     },
