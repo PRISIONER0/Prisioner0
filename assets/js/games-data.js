@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "The Amazing Digital Dating Simulator (ACTUALIZADO)",
+        page: "tadds-fangame.html",
+        cover: "tadds-fangame.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Who is the yandere",
         page: "who-is-the-yandere.html",
         cover: "who-is-the-yandere.webp",
@@ -545,15 +554,6 @@ const games = [
         title: "Overdose (DIA 9)",
         page: "overdose.html",
         cover: "overdose.webp",
-        featured: false,
-        language: "Español/Portuguese",
-        pc: true,
-        android: true,
-    },
-    {
-        title: "The Amazing Digital Dating Simulator",
-        page: "tadds-fangame.html",
-        cover: "tadds-fangame.webp",
         featured: false,
         language: "Español/Portuguese",
         pc: true,
