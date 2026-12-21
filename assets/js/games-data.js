@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Our life now & forever (ARREGLADO)",
+        page: "our-life-nf.html",
+        cover: "our-life-nf.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "The Amazing Digital Dating Simulator (ACTUALIZADO)",
         page: "tadds-fangame.html",
         cover: "tadds-fangame.webp",
@@ -167,15 +176,6 @@ const games = [
         title: "Fnaf Daybreak (ACTUALIZADO)",
         page: "fnaf-daybreak.html",
         cover: "fnaf-daybreak.webp",
-        featured: false,
-        language: "Español/Portuguese",
-        pc: true,
-        android: true,
-    },
-    {
-        title: "Our life now & forever (Acceso anticipado)",
-        page: "our-life-nf.html",
-        cover: "our-life-nf.webp",
         featured: false,
         language: "Español/Portuguese",
         pc: true,
