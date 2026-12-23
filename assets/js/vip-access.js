@@ -198,7 +198,7 @@ async function requestVipDownload(platform) {
         if (platform === "pc") {
 
             window.location.href =
-                "https://pub-622e9a81bd3346fdb72ca5e034ea84a9.r2.dev/Pleasedon'thatechristmas!-PRISIONER0.zip";
+                "https://pub-622e9a81bd3346fdb72ca5e034ea84a9.r2.dev/WhileTheLightsAreOn_PRISIONER0_Windows_ES_PT.zip";
 
             return;
         }
@@ -211,7 +211,7 @@ async function requestVipDownload(platform) {
         if (platform === "android") {
 
             window.location.href =
-                "https://pub-622e9a81bd3346fdb72ca5e034ea84a9.r2.dev/Please_Dont_Hate_Christmas_PRISIONER0_Android.apk";
+                "https://pub-622e9a81bd3346fdb72ca5e034ea84a9.r2.dev/WhileTheLightsAreOn_PRISIONER0_Android_ES_PT.apk";
 
             return;
         }
