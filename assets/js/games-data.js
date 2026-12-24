@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Big bad deers",
+        page: "bigbaddeers.html",
+        cover: "bigbaddeers.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Rotten dinner",
         page: "rotten-dinner.html",
         cover: "rotten-dinner.webp",
