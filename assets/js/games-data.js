@@ -65,6 +65,15 @@ const games = [
     // ================================
 
     {
+        title: "Rotten dinner",
+        page: "rotten-dinner.html",
+        cover: "rotten-dinner.webp",
+        featured: false,
+        language: "Español/Portuguese",
+        pc: true,
+        android: true,
+    },
+    {
         title: "Please dont hate christmas",
         page: "please-dont-hate-christmas.html",
         cover: "please-dont-hate-christmas.webp",
